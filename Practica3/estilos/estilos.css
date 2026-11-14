@@ -1,0 +1,73 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+/* Barra de navegación */
+nav {
+    background-color: #000000;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* Encabezado */
+main {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Línea azul */
+hr {
+    border: 2px solid #0084d6;
+    margin: 20px;
+}
+
+/* Alineación de iconos de imprimir y calendario */
+section:first-of-type {
+    text-align: right;
+    margin-right: 20px;
+}
+
+/* Tarjeta principal de la carrera */
+section > article {
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    margin: 10px 20px;
+    padding: 15px;
+    display: flex;             /* Alinea las 4 columnas en fila */
+    justify-content: space-around; 
+    align-items: center;
+}
+
+/* Quitar bordes a los bloques de texto internos */
+article article {
+    border: none;
+}
+
+/* Colores de textos */
+h3 {
+    color: #0084d6;
+    margin: 5px 0;
+}
+
+p {
+    color: #555555;
+    font-size: 14px;
+}
+
+/* Enlaces de resultados */
+section article a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 5px;
+}

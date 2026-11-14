@@ -1,0 +1,19 @@
+a{
+    color: black;
+}
+
+a:hover{
+    color: antiquewhite;
+}
+
+a:visited{
+    color: coral;
+}
+
+a:active{
+    color: lightblue;
+}
+
+h1{
+    color: beige;
+}
