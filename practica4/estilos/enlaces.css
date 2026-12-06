@@ -1,19 +1,70 @@
-a{
-    color: black;
+:root {
+    --primary-100: #6c35de;
+    --primary-200: #a364ff;
+    --primary-300: #ffc7ff;
+    --accent-100: #d49afd;
+    --accent-200: #373737;
+    --text-100: #ffffff;
+    --text-200: #e0e0e0;
+    --bg-100: #241b35;
+    --bg-200: #342a45;
+    --bg-300: #4d425f;
 }
 
-a:hover{
-    color: antiquewhite;
+body {
+    margin: 20px;
+    background-color: var(--bg-100);
+    color: var(--text-100);
+    font-family: Arial, sans-serif;
 }
 
-a:visited{
-    color: coral;
+h1 {
+    color: var(--primary-200);
 }
 
-a:active{
-    color: lightblue;
+h2 {
+    color: var(--primary-300);
 }
 
-h1{
-    color: beige;
+h3 {
+    color: var(--accent-100);
+}
+
+p, li {
+    color: var(--text-200);
+    line-height: 1.5;
+}
+
+a {
+    color: var(--primary-300);
+}
+
+a:visited {
+    color: var(--accent-100);
+}
+
+a:hover {
+    color: var(--text-100);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--bg-200);
+    color: var(--text-200);
+}
+
+th, td {
+    border: 1px solid var(--bg-300);
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--primary-100);
+    color: var(--text-100);
+}
+
+tr:nth-child(even) {
+    background-color: var(--bg-100);
 }

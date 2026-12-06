@@ -1,6 +1,6 @@
 
 <?php
-include("bodycarreras.php");
+require_once __DIR__ . DIRECTORY_SEPARATOR . 'bodycarreras.php';
 ?>
 
 <!DOCTYPE html>
@@ -16,7 +16,7 @@ include("bodycarreras.php");
 desplegartabla("ISC");
 ?>
 
-<a href="../index.html">Regresar al inicio</a>
+<a href="../index.php">Regresar al inicio</a>
 
 </body>
 </html>

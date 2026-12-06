@@ -41,7 +41,7 @@
         <h3>ISC - Ingeniería en Sistemas Computacionales</h3>
     </a>
 
-    <a href="./elementos/2020_IIA.php">
+    <a href="./elementos/2020_IAA.php">
         <h3>IIA - Ingeniería en Inteligencia Artificial</h3>
     </a>
 

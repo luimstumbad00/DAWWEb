@@ -5,18 +5,12 @@
 function normalizarMateria($nombre)
 {
     $nombre = trim($nombre);
-    $nombre = mb_strtolower($nombre, 'UTF-8');
-
+    // No todos los servidores tienen habilitada la extensión mbstring.
     $nombre = strtr($nombre, [
-        'á' => 'a',
-        'é' => 'e',
-        'í' => 'i',
-        'ó' => 'o',
-        'ú' => 'u',
-        'ñ' => 'n'
+        'Á' => 'a', 'É' => 'e', 'Í' => 'i', 'Ó' => 'o', 'Ú' => 'u', 'Ñ' => 'n',
+        'á' => 'a', 'é' => 'e', 'í' => 'i', 'ó' => 'o', 'ú' => 'u', 'ñ' => 'n'
     ]);
-
-    return $nombre;
+    return strtolower($nombre);
 }
 
 // Calificaciones obtenidas hasta tercer semestre
@@ -50,7 +44,7 @@ foreach ($calificaciones as $materia => $calificacion) {
 }
 
 // Ubicación del CSV
-$archivoCSV = __DIR__ . "'materias/LCD.csv'";
+$archivoCSV = dirname(__DIR__) . DIRECTORY_SEPARATOR . 'materias' . DIRECTORY_SEPARATOR . 'LCD.csv';
 
 ?>
 
@@ -69,14 +63,14 @@ $archivoCSV = __DIR__ . "'materias/LCD.csv'";
         .resumen {
             padding: 20px;
             margin: 20px 0;
-            background: #f1f1f1;
-            border-radius: 8px;
+            background: var(--bg-200);
+            border: 1px solid var(--bg-300);
         }
 
         .promedio {
             font-size: 32px;
             font-weight: bold;
-            color: #8b0000;
+            color: var(--primary-300);
         }
 
         .tabla-materias {
@@ -84,21 +78,24 @@ $archivoCSV = __DIR__ . "'materias/LCD.csv'";
             border-collapse: collapse;
             margin-bottom: 25px;
             font-size: 13px;
+            color: var(--text-100);
+            background: var(--bg-200);
         }
 
         .tabla-materias th {
-            background: #8b0000;
+            background: var(--primary-100);
             color: white;
             padding: 9px;
         }
 
         .tabla-materias td {
             padding: 8px;
-            border-bottom: 1px solid #ccc;
+            border-bottom: 1px solid var(--primary-100);
+            color: var(--text-100);
         }
 
         .tabla-materias tr:nth-child(even) {
-            background: #f2f2f2;
+            background: var(--bg-100);
         }
 
         .calificacion {
@@ -107,12 +104,12 @@ $archivoCSV = __DIR__ . "'materias/LCD.csv'";
         }
 
         .pendiente {
-            color: #777;
+            color: var(--primary-300);
             font-weight: normal;
         }
 
         .semestre {
-            background: #8b0000;
+            background: var(--bg-300);
             color: white;
             padding: 10px;
             margin-top: 25px;
@@ -161,6 +158,7 @@ $archivoCSV = __DIR__ . "'materias/LCD.csv'";
                 );
 
                 // Identificar columnas
+                $encabezados = array_map('trim', $encabezados);
                 $columnas = array_flip($encabezados);
 
                 $indiceSemestre = $columnas["Semestre"] ?? null;
@@ -341,7 +339,7 @@ $archivoCSV = __DIR__ . "'materias/LCD.csv'";
 
     ?>
 
-    <a href="../index.html">Regresar al inicio</a>
+    <a href="../index.php">Regresar al inicio</a>
 
 </body>
 </html>

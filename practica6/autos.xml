@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coleccion nombre="Colección de Autos a Escala">
+    <coche id="1" categoria="Deportivo">
+        <fabricante>Audi</fabricante>
+        <modelo>R8 V10</modelo>
+        <anio>2020</anio>
+        <color>Gris metálico</color>
+        <marca>Hot Wheels</marca>
+        <escala>1:64</escala>
+        <imagen>img/audi-r8.jpg</imagen>
+    </coche>
+
+    <coche id="2" categoria="JDM">
+        <fabricante>Nissan</fabricante>
+        <modelo>Skyline GT-R (R34)</modelo>
+        <anio>1999</anio>
+        <color>Azul</color>
+        <marca>Tomica</marca>
+        <escala>1:62</escala>
+        <imagen>img/nissan-r34.jpg</imagen>
+    </coche>
+
+    <coche id="3" categoria="Superdeportivo">
+        <fabricante>Porsche</fabricante>
+        <modelo>911 GT3 RS</modelo>
+        <anio>2023</anio>
+        <color>Verde</color>
+        <marca>Bburago</marca>
+        <escala>1:24</escala>
+        <imagen>img/porsche-911.jpg</imagen>
+    </coche>
+</coleccion>

@@ -1,7 +1,7 @@
 {
 	"serverpruebasDAW": {
 		"type": "sftp",
-		"host": "192.168.1.66",
+		"host": "10.100.74.199",
 		"port": 22,
 		"username": "laguilart",
 		"password": "1234",

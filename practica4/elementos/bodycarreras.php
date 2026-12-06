@@ -50,7 +50,8 @@ function desplegartabla($carrera)
     $datos = $carreras[$carrera];
 
     // Ruta del CSV correspondiente
-    $archivoCSV = __DIR__ . "'materias/'" . $carrera . ".csv";
+    $directorioMaterias = dirname(__DIR__) . DIRECTORY_SEPARATOR . 'materias';
+    $archivoCSV = $directorioMaterias . DIRECTORY_SEPARATOR . strtoupper(trim($carrera)) . '.csv';
 
     echo "<h1>" . htmlspecialchars($datos["nombre"]) . "</h1>";
 
@@ -112,7 +113,7 @@ function desplegartabla($carrera)
     echo "<h2>Mapa curricular y unidades de aprendizaje</h2>";
 
     if (!file_exists($archivoCSV)) {
-        echo "<p>No se encontró el archivo CSV: " . htmlspecialchars($carrera) . ".csv</p>";
+        echo "<p>No se encontró el archivo CSV esperado en: " . htmlspecialchars($archivoCSV) . "</p>";
         return;
     }
 
@@ -134,6 +135,7 @@ function desplegartabla($carrera)
 
     // Eliminar BOM si existe
     $encabezados[0] = preg_replace('/^\xEF\xBB\xBF/', '', $encabezados[0]);
+    $encabezados = array_map('trim', $encabezados);
 
     echo "<table border='1' cellpadding='8' cellspacing='0'>";
 
